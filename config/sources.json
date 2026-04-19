@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Amazon Global Selling Blog",
+    "url": "https://sell.amazon.com/blog",
+    "category": "platform",
+    "format": "html",
+    "why": "Official Amazon seller-facing updates on international selling and compliance."
+  },
+  {
+    "name": "Amazon Seller Forums",
+    "url": "https://sellercentral.amazon.com/seller-forums",
+    "category": "platform",
+    "format": "html",
+    "why": "Official announcements and seller-impacting updates from Amazon staff."
+  },
+  {
+    "name": "Amazon Ads What's New",
+    "url": "https://advertising.amazon.com/resources/whats-new",
+    "category": "ads",
+    "format": "html",
+    "why": "Official Amazon Ads feature/product change log."
+  },
+  {
+    "name": "Amazon Ads Blog",
+    "url": "https://advertising.amazon.com/blog",
+    "category": "ads",
+    "format": "html",
+    "why": "Context on ad-product changes and launches."
+  },
+  {
+    "name": "Shopify Changelog",
+    "url": "https://changelog.shopify.com/",
+    "category": "platform",
+    "format": "html_or_rss",
+    "why": "Best official source for Shopify merchant-facing product changes."
+  },
+  {
+    "name": "Shopify Legal",
+    "url": "https://www.shopify.com/legal",
+    "category": "policy",
+    "format": "html",
+    "why": "Canonical policy/terms changes affecting merchants."
+  },
+  {
+    "name": "TikTok Shop Help Center",
+    "url": "https://support.tiktok.com/en/business-and-creator/tiktok-shop",
+    "category": "platform",
+    "format": "html",
+    "why": "Official TikTok Shop rules, operations and policy guidance."
+  },
+  {
+    "name": "TikTok Shop Academy",
+    "url": "https://academy.tiktok.com/",
+    "category": "platform",
+    "format": "html",
+    "why": "Official training/docs that often reflect process and feature updates."
+  },
+  {
+    "name": "Temu Newsroom",
+    "url": "https://about.temu.com/newsroom/",
+    "category": "platform",
+    "format": "html",
+    "why": "Official announcements on expansion, compliance and partnerships."
+  },
+  {
+    "name": "SHEIN Group Newsroom",
+    "url": "https://www.sheingroup.com/newsroom/",
+    "category": "platform",
+    "format": "html",
+    "why": "Official updates on marketplace expansion and compliance posture."
+  },
+  {
+    "name": "PayPal Newsroom",
+    "url": "https://newsroom.paypal-corp.com/",
+    "category": "payments",
+    "format": "html",
+    "why": "Official product/policy updates affecting merchant payments."
+  },
+  {
+    "name": "PayPal Developer Release Notes",
+    "url": "https://developer.paypal.com/docs/release-notes/",
+    "category": "payments",
+    "format": "html",
+    "why": "Direct signal for API and merchant integration changes."
+  },
+  {
+    "name": "UPS Service Alerts",
+    "url": "https://www.ups.com/us/en/support/shipping-support/service-alerts.page",
+    "category": "logistics",
+    "format": "html",
+    "why": "Operational disruptions affecting delivery promises and costs."
+  },
+  {
+    "name": "FedEx Service Alerts",
+    "url": "https://www.fedex.com/en-us/service-alerts.html",
+    "category": "logistics",
+    "format": "html",
+    "why": "Official carrier disruption signal."
+  },
+  {
+    "name": "DHL Press",
+    "url": "https://www.dhl.com/global-en/home/press.html",
+    "category": "logistics",
+    "format": "html",
+    "why": "Cross-border logistics and expansion updates."
+  },
+  {
+    "name": "USPS Service Alerts",
+    "url": "https://about.usps.com/newsroom/service-alerts/",
+    "category": "logistics",
+    "format": "html",
+    "why": "Official disruptions and international mail suspensions."
+  },
+  {
+    "name": "CBP CSMS",
+    "url": "https://www.cbp.gov/trade/automated/cargo-systems-messaging-service",
+    "category": "regulatory",
+    "format": "html",
+    "why": "High-value customs operational notices and import rule shifts."
+  },
+  {
+    "name": "Federal Register - CBP",
+    "url": "https://www.federalregister.gov/agencies/customs-and-border-protection",
+    "category": "regulatory",
+    "format": "api_or_rss",
+    "why": "Proposed/final rules that affect landed cost and compliance."
+  },
+  {
+    "name": "Marketplace Pulse",
+    "url": "https://www.marketplacepulse.com/feed",
+    "category": "news",
+    "format": "rss",
+    "why": "Marketplace strategy and seller ecosystem shifts."
+  },
+  {
+    "name": "FreightWaves",
+    "url": "https://www.freightwaves.com/feed",
+    "category": "news",
+    "format": "rss",
+    "why": "Freight pricing and supply-chain disruption signal."
+  },
+  {
+    "name": "The Loadstar",
+    "url": "https://theloadstar.com/feed/",
+    "category": "news",
+    "format": "rss",
+    "why": "International freight and cross-border shipping developments."
+  },
+  {
+    "name": "EcommerceBytes",
+    "url": "https://www.ecommercebytes.com/C/blog/blog.pl?/pl/feeds/blog.xml",
+    "category": "news",
+    "format": "rss",
+    "why": "Seller-centric marketplace policy and fee coverage."
+  }
+]
